@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://baltop.vitagroup.fr/logo-pastel.jpg" alt="Bal'Top" width="220" />
+<img src="https://baltop.vitagroup.fr/logo.png" alt="Bal'Top" width="220" />
 
 # BAL'TOP
 
