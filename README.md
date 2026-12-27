@@ -14,7 +14,7 @@ A private multiplayer ranking game. Create a room, invite your friends, and find
 <a href="https://github.com/Antoine601">
   <img src="https://img.shields.io/badge/GitHub-17151F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
-<a href="https://github.com/Antoine601/BalTop-FR">
+<a href="https://github.com/Antoine601/BalTop/blob/main/README.fr.md">
   <img src="https://img.shields.io/badge/Version_fran%C3%A7aise-7B6BB5?style=for-the-badge" alt="French version"/>
 </a>
 <a href="https://github.com/Antoine601/BalTop">
@@ -32,6 +32,8 @@ A private multiplayer ranking game. Create a room, invite your friends, and find
 </div>
 
 Live game: **[https://baltop.vitagroup.fr](https://baltop.vitagroup.fr/)**
+
+Language: English · [Français](README.fr.md)
 
 ---
 
@@ -94,6 +96,6 @@ The source code is **not public**. This repository is a public presentation of t
 - GitHub: [Antoine601](https://github.com/Antoine601)
 - Portfolio: [goi.vitagroup.fr](https://goi.vitagroup.fr/)
 - VitaGroup: [vitagroup.fr](https://vitagroup.fr)
-- French repository: [BalTop-FR](https://github.com/Antoine601/BalTop-FR)
+- French README: [README.fr.md](README.fr.md)
 
 Building things, one project at a time.
